@@ -1,0 +1,7 @@
+nul
+.claude/
+.playwright-mcp/
+images/
+miray_fashions/images/
+__pycache__/
+*.pyc
